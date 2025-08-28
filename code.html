@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YNP Logistics | Global Shipping Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --ynp-blue: #005d9f;
+            --ynp-light-blue: #00a8e1;
+            --ynp-dark-blue: #003865;
+            --ynp-accent: #f39200;
+        }
+        
+        .btn-primary {
+            background-color: var(--ynp-blue);
+            color: white;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--ynp-dark-blue);
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            background-color: white;
+            color: var(--ynp-blue);
+            border: 2px solid var(--ynp-blue);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-secondary:hover {
+            background-color: var(--ynp-light-blue);
+            color: white;
+            border-color: var(--ynp-light-blue);
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, var(--ynp-blue) 0%, var(--ynp-light-blue) 100%);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        
+        .transition-all {
+            transition: all 0.3s ease;
+        }
+        
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            background-color: rgba(0, 168, 225, 0.1);
+        }
+        
+        .tracking-input:focus {
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(0, 93, 159, 0.3);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z confident-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="#" class="flex-shrink-0 flex items-center">
+                        <span class="text-2xl font-bold text-ynp-blue">YNP</span>
+                        <span class="ml-1 text-2xl font-light">Logistics</span>
+                    </a>
+                    <div class="hidden md:ml-10 md:flex md:space-x-8">
+                        <a href="#" class="text-ynp-blue border-b-2 border-ynp-blue px-1 pt-1 text-sm font-medium">Home</a>
+                        <a href="#" class="text-gray-500 hover:text-gray-700 px-1 pt-1 text-sm font-medium">Services</a>
+                        <a href="#" class="text-gray-500 hover:text-gray-700 px-1 pt-1 text-sm font-medium">Tracking</a>
+                        <a href="#" class="text-gray-500 hover:text-gray-700 px-1 pt-1 text-sm font-medium">About</a>
+                        <a href="#" class="text-gray-500 hover:text-gray-700 px-1 pt-1 text-sm font-medium">Contact</a>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="#" class="text-gray-500 hover:text-gray-700 text-sm font-medium">Login</a>
+                    <a href="#" class="btn-primary px-4 py-2 rounded-md text-sm font-medium">Get Started</a>
+                </div>
+                <div class="-mr-2 flex items-center md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-gradient text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+                        Connecting Markets. Delivering Value.
+                    </h1>
+                    <p class="text-xl mb-8 opacity-90">
+                        YNP Logistics provides smart, sustainable global shipping solutions tailored to your supply chain needs.
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
+                        <a href="#" class="btn-secondary px-6 py-3 rounded-md text-sm font-medium text-center">
+                            Get a Quote <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="#" class="bg-white bg-opacity-10 hover:bg-opacity-20 px-6 py-3 rounded-md text-sm font-medium text-center border border-white border-opacity-30">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <img src="https://placehold.co/800x500" alt="Modern cargo ship at sea with containers stacked efficiently under a clear blue sky" class="rounded-lg shadow-xl" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tracking Section -->
+    <div class="bg-gray-100 py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 bg-white rounded-xl shadow-md p-8">
+            <h2 class="text-2xl font-bold text-center mb-8 text-ynp-blue">Track Your Shipment</h2>
+            <div class="flex flex-col md:flex-row">
+                <input type="text" placeholder="Enter your tracking number" class="tracking-input flex-grow px-4 py-3 border border-gray-300 rounded-md focus:border-ynp-blue">
+                <button class="btn-primary mt-3 md:mt-0 md:ml-3 px-6 py-3 rounded-md text-sm font-medium">
+                    Track <i class="fas fa-search ml-2"></i>
+                </button>
+            </div>
+            <p class="text-center text-gray-500 mt-4">
+                Need help? <a href="#" class="text-ynp-light-blue hover:underline">Contact our support team</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <div class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-ynp-blue mb-4">Our Shipping Solutions</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Comprehensive logistics services tailored to meet your global supply chain requirements.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-md card-hover transition-all">
+                    <div class="service-icon rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-ship text-3xl text-ynp-blue"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-center text-ynp-blue">Ocean Freight</h3>
+                    <p class="text-gray-600 text-center">
+                        Cost-effective and reliable container shipping services across all major global routes with optimized schedules.
+                    </p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-md card-hover transition-all">
+                    <div class="service-icon rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-plane text-3xl text-ynp-blue"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-center text-ynp-blue">Air Freight</h3>
+                    <p class="text-gray-600 text-center">
+                        Fast and secure air cargo solutions with priority handling for time-sensitive shipments.
+                    </p>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-md card-hover transition-all">
+                    <div class="service-icon rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-truck text-3xl text-ynp-blue"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-center text-ynp-blue">Land Transport</h3>
+                    <p class="text-gray-600 text-center">
+                        Comprehensive road and rail solutions with real-time tracking for efficient inland distribution.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="bg-ynp-blue text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:items-center md:justify-between">
+                <div class="md:w-2/3 mb-8 md:mb-0">
+                    <h2 class="text-2xl font-bold mb-4">Ready to streamline your shipping?</h2>
+                    <p class="opacity-90">
+                        Our logistics experts are ready to optimize your supply chain and reduce costs.
+                    </p>
+                </div>
+                <div class="md:w-1/3">
+                    <a href="#" class="inline-block btn-secondary px-8 py-3 rounded-md text-sm font-medium text-center">
+                        Contact Us <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Global Network Section -->
+    <div class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h2 class="text-3xl font-bold text-ynp-blue mb-6">Global Network. Local Expertise.</h2>
+                    <p class="text-gray-600 mb-6">
+                        With offices in over 50 countries and a network of trusted partners, YNP Logistics delivers seamless end-to-end supply chain solutions wherever your business takes you.
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-ynp-light-blue mt-1 mr-2"></i>
+                            <span class="text-gray-700">24/7 customer support in your local language</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-ynp-light-blue mt-1 mr-2"></i>
+                            <span class="text-gray-700">Customs clearance specialists in every major port</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-ynp-light-blue mt-1 mr-2"></i>
+                            <span class="text-gray-700">Real-time tracking at every stage</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="bg-white p-4 rounded-xl shadow-md">
+                        <img src="https://placehold.co/800x500" alt="World map showing major shipping routes with dots representing YNP Logistics offices around the globe" class="rounded-lg" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sustainability Section -->
+    <div class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <div class="bg-gray-50 p-4 rounded-xl shadow-md">
+                        <img src="
